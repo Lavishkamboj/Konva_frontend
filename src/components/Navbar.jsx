@@ -7,7 +7,7 @@ function Navbar({
   setTransformPreview
 }) {
 
-  const API = "http://localhost:5000/api/canvases";
+  const API = "https://konva-backend-81ia.onrender.com/api/canvases";
 
   const [name, setName] = useState("Untitled");
   const [canvasId, setCanvasId] = useState(null);
